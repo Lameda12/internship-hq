@@ -35,7 +35,7 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: "Internship HQ ${{ github.ref_name }}"
           releaseBody: "See CHANGELOG or release notes."
-          draft: false
+          releaseDraft: false
           prerelease: false
           args: --target universal-apple-darwin
 
@@ -63,7 +63,7 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: "Internship HQ ${{ github.ref_name }}"
           releaseBody: "See CHANGELOG or release notes."
-          draft: false
+          releaseDraft: false
           prerelease: false
 
   release-linux:
@@ -95,5 +95,5 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: "Internship HQ ${{ github.ref_name }}"
           releaseBody: "See CHANGELOG or release notes."
-          draft: false
+          releaseDraft: false
           prerelease: false

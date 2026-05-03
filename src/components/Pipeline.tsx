@@ -88,7 +88,7 @@ function KanbanColumn({ stage, label, apps, onAdd, isGlobalEmpty }: ColumnProps)
 }
 
 export default function Pipeline(): ReactElement {
-  const { applications, updateApp, openModal, addApp } = useAppStore()
+  const { applications, updateApp, openModal } = useAppStore()
   const [activeApp, setActiveApp] = useState<Application | null>(null)
 
   const sensors = useSensors(
